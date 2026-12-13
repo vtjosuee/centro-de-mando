@@ -1,8 +1,8 @@
 // Centro de mando: guarda la app en el dispositivo para que abra sin conexión.
 // Primero intenta la red (así se actualiza sola) y, si no hay, usa la copia guardada.
 // Los datos no pasan por aquí: van directos a la API de GitHub y nunca se guardan en esta caché.
-const CACHE = 'centro-v2';
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
+const CACHE = 'centro-v3';
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icono-180.png', './icono-192.png', './icono-512.png', './icono-maskable-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
